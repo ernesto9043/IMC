@@ -29,12 +29,12 @@
                 <Label                   
                     Grid.Row="0"
                     Grid.Column="0"
-                    Text="Peso en kilogramos:"/>
+                    Text="Peso en Kilogramos:"/>
                 <Entry
                     Grid.Row="1"
                     Grid.Column="0"/>
                 <Label
-                    Text="Estatura en metros"
+                    Text="Estatura en Metros"
                     Grid.Row="2"
                     Grid.Column="0"/>
                 <Entry
@@ -67,7 +67,7 @@
             Padding="16">
 
             <Border.StrokeShape>
-                <RoundRectangle CornerRadius="10"/>
+                <RoundRectangle CornerRadius="12"/>
             </Border.StrokeShape>
 
 
@@ -78,7 +78,7 @@
                     FontSize="Small"
                     Grid.Row="0"
                     Grid.Column="0"
-                    Text="El indice de masa corporal de la persona es: "/>
+                    Text="El Indice de Masa Corporal de la persona es: "/>
                 
 
                 <Label
