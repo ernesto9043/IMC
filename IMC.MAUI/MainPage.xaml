@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="IMC.MAUI.MainPage"
              Title="Indice Masa Corporal"
-             Shell.BackgroundColor="#512BD4"
+             Shell.BackgroundColor="#ac99ea"
              Shell.TitleColor="White">
 
     <Grid
@@ -29,17 +29,23 @@
                 <Label                   
                     Grid.Row="0"
                     Grid.Column="0"
-                    Text="Peso en Kilogramos:"/>
+                    Text="Peso en kilogramos:"
+                    FontSize="Small"/>
                 <Entry
                     Grid.Row="1"
-                    Grid.Column="0"/>
+                    Grid.Column="0"
+                    FontSize="Small"
+                    x:Name="PesoEntry"/>
                 <Label
-                    Text="Estatura en Metros"
+                    Text="Estatura en metros"
                     Grid.Row="2"
-                    Grid.Column="0"/>
+                    Grid.Column="0"
+                    FontSize="Small"/>
                 <Entry
                     Grid.Row="3"
-                    Grid.Column="0"/>
+                    Grid.Column="0"
+                    FontSize="Small"
+                    x:Name="EstaturaEntry"/>
             </Grid>
 
         </Border>
@@ -50,13 +56,15 @@
             HorizontalOptions="Center"
             VerticalOptions="Center"
             Spacing="36">
-            
+
             <Button
                 FontSize="Small"
-                Text="Calcular"/>
+                Text="Calcular"
+                Clicked="OnCalcularButtonClicked"/>
             <Button
                 FontSize="Small"
-                Text="Limpiar"/>
+                Text="Limpiar"
+                Clicked="OnLimpiarButtonClicked"/>
 
         </HorizontalStackLayout>
 
@@ -87,7 +95,8 @@
                    FontSize="Medium"
                    Grid.Row="1"  
                    Grid.Column="0"                   
-                   Text="24.123"/>
+                   Text=""
+                   x:Name="ImcLabel"/>
 
                 <Label
                     FontSize="Small"
@@ -101,7 +110,9 @@
                     FontSize="Medium"
                     Grid.Row="3"
                     Grid.Column="0"
-                    Text="Peso normal"/>
+                    Text=""
+                    x:Name="SituacionNutriLabel"/>
+
 
 
             </Grid>
